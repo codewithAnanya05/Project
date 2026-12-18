@@ -1,11 +1,11 @@
 # Internship Class Repository
 
-A central repository containing all assignments, projects, exercises, and notes completed during my PYTHON IN AI internship class at Nalanda Institute Of Technology.
+A central repository containing all assignments, projects, exercises, and notes completed during my PYTHON USING AI internship class at Nalanda Institute Of Technology.
 
 ## 📌 Overview
 
-- **Program / Class:** [Name of Internship / Course]
-- **Duration:** [Start Date] – [End Date]
+- **Program / Class:** [PYTHON USING AI]
+- **Duration:** [10-12-26] – [25-01-27]
 - **Focus Areas:** [e.g., Web Development, Data Analysis, Python, UI/UX]
 - **Tech Stack / Tools:** [e.g., HTML, CSS, JavaScript, Python, Git, VS Code]
 
